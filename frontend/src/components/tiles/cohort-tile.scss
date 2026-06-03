@@ -1,0 +1,47 @@
+@use "../../../styles/index.scss" as *;
+
+.cohort-tile {
+  display: flex;
+  padding: 20px;
+  background-color: $ink-700;
+  border: $border-sm solid $color-border;
+  border-radius: 24px;
+  min-height: 140px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: $color-primary;
+    transform: translateY(-2px);
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+    gap: 16px;
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      color: $color-text;
+    }
+  }
+
+  &__stats {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__stat {
+    font-size: 13px;
+    color: $color-muted;
+
+    strong {
+      font-family: $font-mono;
+      color: $color-accent;
+    }
+  }
+}

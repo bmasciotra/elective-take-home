@@ -1,0 +1,167 @@
+@use "../../../styles/index.scss" as *;
+
+.create-waitlist {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: $color-text;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    span {
+      font-size: 13px;
+      color: $color-muted;
+    }
+
+    .create-waitlist__error {
+      font-size: 12px;
+      color: $danger;
+    }
+
+    input {
+      padding: 10px 14px;
+      font-family: $font-sans;
+      font-size: 14px;
+      color: $color-text;
+      background-color: $color-bg;
+      border: $border-sm solid $color-border;
+      border-radius: 10px;
+      outline: none;
+
+      &:focus {
+        border-color: $color-primary;
+      }
+    }
+  }
+
+  &__cohorts {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    background-color: $color-bg;
+    border: $border-sm solid $color-border;
+    border-radius: 12px;
+  }
+
+  &__cohorts-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: $color-muted;
+  }
+
+  &__hint {
+    margin: 0;
+    font-size: 13px;
+    color: $color-muted-2;
+  }
+
+  &__cohort-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    span {
+      font-family: $font-mono;
+      font-size: 13px;
+      color: $color-accent;
+    }
+
+    input {
+      flex: 1;
+      padding: 8px 12px;
+      font-family: $font-mono;
+      font-size: 14px;
+      color: $color-text;
+      background-color: $color-surface;
+      border: $border-sm solid $color-border;
+      border-radius: 8px;
+      outline: none;
+
+      &:focus {
+        border-color: $color-primary;
+      }
+    }
+  }
+
+  &__add {
+    font-size: 13px;
+    font-weight: 600;
+    color: $color-primary;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  &__remove {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+    line-height: 1;
+    color: $color-muted;
+    background: transparent;
+    border: $border-sm solid $color-border;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:hover {
+      color: $danger;
+      border-color: $danger;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  &__btn {
+    padding: 10px 18px;
+    font-family: $font-sans;
+    font-size: 14px;
+    font-weight: 600;
+    color: $color-text;
+    background-color: $color-surface-2;
+    border: $border-sm solid $color-border;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &--primary {
+      color: $color-primary-fg;
+      background-color: $color-primary;
+      border-color: $color-primary;
+
+      &:hover {
+        background-color: $color-primary-hover;
+        border-color: $color-primary-hover;
+      }
+    }
+  }
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

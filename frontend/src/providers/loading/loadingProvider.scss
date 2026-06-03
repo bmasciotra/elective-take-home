@@ -1,0 +1,32 @@
+@use "../../../styles/index.scss" as *;
+
+.global-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 200;
+  background-color: $color-primary-soft;
+  overflow: hidden;
+
+  // Indeterminate sliding indicator
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 40%;
+    background-color: $color-primary;
+    border-radius: 0 4px 4px 0;
+    animation: global-loader-slide 1s ease-in-out infinite;
+  }
+}
+
+@keyframes global-loader-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}

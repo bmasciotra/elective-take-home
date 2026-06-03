@@ -1,0 +1,217 @@
+@use "../../../styles/index.scss" as *;
+
+.waitlist-tile {
+  display: flex;
+  padding: 20px;
+  background-color: $ink-700;
+  border: $border-sm solid $color-border;
+  border-radius: 24px;
+  min-height: 140px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: $color-primary;
+    transform: translateY(-2px);
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+    gap: 16px;
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      color: $color-text;
+      overflow-wrap: anywhere;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto;
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__stat {
+    font-size: 13px;
+    color: $color-muted;
+    white-space: nowrap;
+
+    strong {
+      font-family: $font-mono;
+      color: $color-accent;
+    }
+  }
+
+  &__btn {
+    padding: 6px 14px;
+    font-family: $font-sans;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    flex: 1 1 auto;
+    min-width: fit-content;
+
+    &--primary {
+      color: $color-primary-fg;
+      background-color: $color-primary;
+      border: none;
+
+      &:hover {
+        background-color: $color-primary-hover;
+        transform: translateY(-1px);
+      }
+    }
+
+    &--secondary {
+      color: $color-primary;
+      background-color: rgba($color-primary, 0.12);
+      border: $border-sm solid $color-primary;
+
+      &:hover {
+        background-color: rgba($color-primary, 0.2);
+        transform: translateY(-1px);
+      }
+    }
+
+    &--danger {
+      color: $danger;
+      background-color: rgba($danger, 0.12);
+      border: $border-sm solid $danger;
+
+      &:hover {
+        background-color: rgba($danger, 0.2);
+        transform: translateY(-1px);
+      }
+    }
+  }
+}
+
+.strong {
+  font-family: $font-mono;
+  color: $color-accent;
+}
+
+.creators-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    span {
+      font-size: 13px;
+      color: $color-muted;
+    }
+
+    input {
+      padding: 10px 14px;
+      font-family: $font-mono;
+      font-size: 14px;
+      color: $color-text;
+      background-color: $color-bg;
+      border: $border-sm solid $color-border;
+      border-radius: 10px;
+      outline: none;
+
+      &:focus {
+        border-color: $color-primary;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  &__btn {
+    padding: 10px 18px;
+    font-family: $font-sans;
+    font-size: 14px;
+    font-weight: 600;
+    color: $color-text;
+    background-color: $color-surface-2;
+    border: $border-sm solid $color-border;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &--primary {
+      color: $color-primary-fg;
+      background-color: $color-primary;
+      border-color: $color-primary;
+
+      &:hover {
+        background-color: $color-primary-hover;
+        border-color: $color-primary-hover;
+      }
+    }
+
+    &--secondary {
+      color: $color-primary;
+      background-color: rgba($color-primary, 0.12);
+      border-color: $color-primary;
+
+      &:hover {
+        background-color: rgba($color-primary, 0.2);
+        border-color: $color-primary;
+      }
+    }
+
+    &--danger {
+      color: #FFFFFF;
+      background-color: $danger;
+      border-color: $danger;
+
+      &:hover {
+        background-color: darken($danger, 8%);
+        border-color: darken($danger, 8%);
+      }
+    }
+  }
+}
+
+.delete-confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: $color-text;
+  }
+}

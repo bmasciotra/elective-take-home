@@ -1,0 +1,37 @@
+@use "../../../../styles/index.scss" as *;
+
+.grid-tile {
+  display: flex;
+  padding: 24px;
+  background-color: $ink-700;
+  border: $border-sm solid $color-border;
+  border-radius: 24px;
+  min-height: 200px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: $color-primary;
+    transform: translateY(-2px);
+  }
+}
+
+.grid-tile__container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  width: 100%;
+
+  h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    color: $color-text;
+  }
+
+  p {
+    margin: 0;
+    color: $color-muted;
+  }
+}

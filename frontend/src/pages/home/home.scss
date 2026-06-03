@@ -1,0 +1,10 @@
+@use "../../../styles/index.scss" as *;
+
+.home {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+}

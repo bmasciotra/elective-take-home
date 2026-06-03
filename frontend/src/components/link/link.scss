@@ -1,0 +1,56 @@
+@use "../../../styles/index.scss" as *;
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: $gap-sm;
+  padding: 8px 14px;
+  border-radius: 24px;
+  transition: 0.2s ease-in-out;
+  border: solid transparent $border-sm; // to add the singular pixel to avoid strange UI resizing on hover
+
+  &:hover {
+    cursor: pointer;
+    opacity: 0.8;
+    border: solid $ink-500 1px;
+    scale: 1.05;
+  }
+
+  // Tighten spacing so all items fit the shrunken pill on phones.
+  @media (max-width: $bp-mobile) {
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  // On the narrowest screens drop the text labels and show icons only.
+  @media (max-width: 420px) {
+    justify-content: center;
+    padding: 8px;
+
+    span {
+      display: none;
+    }
+  }
+}
+
+a {
+  text-decoration: none;
+  all: unset;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.focus {
+  background-color: #6D28D9;
+
+  &:hover {
+    border: solid $violet-900 $border-sm !important; // override the hover for focused elements
+  }
+}

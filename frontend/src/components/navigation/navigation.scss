@@ -1,0 +1,40 @@
+@use "../../../styles/index.scss" as *;
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+
+  @media (max-width: $bp-mobile) {
+    height: auto;
+    padding: 12px;
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0;
+    width: auto;
+    min-width: 480px;
+    background-color: $ink-600;
+    border-radius: 32px;
+    box-shadow: 0 0 5px 2px $nav-shadow;
+    gap: 10px;
+
+    // Drop the fixed min-width so the pill shrinks to fit the viewport
+    // instead of overflowing off the right edge on small screens.
+    @media (max-width: $bp-mobile) {
+      width: 100%;
+      min-width: 0;
+      padding: 8px;
+      gap: 4px;
+      border-radius: 24px;
+    }
+  }
+}
+

@@ -1,0 +1,139 @@
+@use "../../../styles/index.scss" as *;
+
+.cohorts {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+  color: $color-text;
+
+  @media (max-width: $bp-mobile) {
+    gap: 16px;
+    padding: 16px;
+  }
+
+  &__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+
+    @media (max-width: $bp-mobile) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__title {
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      color: $color-text;
+    }
+
+    p {
+      margin: 4px 0 0;
+      color: $color-muted;
+    }
+  }
+
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    gap: $gap-sm;
+    width: 100%;
+
+    @media (max-width: $bp-mobile) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__search {
+    flex: 1;
+    padding: 12px 16px;
+    font-family: $font-sans;
+    font-size: 14px;
+    color: $color-text;
+    background-color: $color-surface;
+    border: $border-sm solid $color-border;
+    border-radius: 12px;
+    outline: none;
+
+    &::placeholder {
+      color: $color-muted-2;
+    }
+
+    &:focus {
+      border-color: $color-primary;
+    }
+  }
+
+  &__groups {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  &__group-head {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding-bottom: 8px;
+    border-bottom: $border-sm solid $color-border;
+
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      color: $color-text;
+    }
+  }
+
+  &__group-meta {
+    font-family: $font-mono;
+    font-size: 13px;
+    color: $color-muted;
+  }
+
+  &__queue {
+    display: flex;
+    flex-wrap: wrap; // handle overflow of cohorts
+    gap: 16px;
+    padding-bottom: 8px;
+
+    .cohort-tile {
+      min-width: 220px;
+      flex-shrink: 0;
+    }
+
+  
+    @media (max-width: $bp-tablet) {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+      .cohort-tile {
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: $bp-mobile) {
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 12px;
+    }
+  }
+
+  &__empty {
+    color: $color-muted;
+    text-align: center;
+    padding: 40px 0;
+  }
+}
