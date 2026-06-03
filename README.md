@@ -85,9 +85,4 @@ Modelling creators as counts keeps operations cheap (arithmetic over cohort coun
 
 I went a bit overtime, mainly because I wanted to showcase more of my backend skillset and the organizational effort that goes into structuring and building out a backend system. I always add test cases as I go, since I try to follow TDD as closely as possible (any bug usually means there's a missing test case!). Part of that extra effort was creating minimal Docker files to host the application's infrastructure (UI, backend, and database), along with a focused test suite for the core waiting list service to make sure each method behaves as expected.
 
----
 
-Thank you again for your time, and consideration.
-
-Sincerely,
-Bradley Masciotra
